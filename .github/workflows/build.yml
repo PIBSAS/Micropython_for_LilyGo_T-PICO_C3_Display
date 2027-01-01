@@ -29,7 +29,7 @@ jobs:
     - name: Clone st7789_mpy
       run: git clone https://github.com/russhughes/st7789_mpy.git
 
-    - name: Clone TPicoESPC3
+    - name: Clone the TPicoESPC3 module
       run: git clone https://github.com/PIBSAS/TPicoESPC3.git
 
     - name: Copy tdt_config and some fonts like frozen modules
